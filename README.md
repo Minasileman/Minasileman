@@ -39,8 +39,19 @@ $ ./current_mission.sh
 <div align="center">
 <img src="https://github-readme-stats.vercel.app/api?username=Minasileman&show_icons=true&theme=dark&hide_border=true&title_color=00ff41&icon_color=00ff41&text_color=c9d1d9&bg_color=0d1117" alt="GitHub Stats" />
 <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Minasileman&layout=compact&theme=dark&hide_border=true&title_color=00ff41&text_color=c9d1d9&bg_color=0d1117" alt="Top Languages" />
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=Minasileman&theme=dark&hide_border=true&ring=00ff41&fire=00ff41&currStreakLabel=00ff41" alt="GitHub Streak" />
 </div>
 </details>
+
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Minasileman/Minasileman/output/github-contribution-grid-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Minasileman/Minasileman/output/github-contribution-grid-snake.svg" />
+  <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/Minasileman/Minasileman/output/github-contribution-grid-snake.svg" />
+</picture>
+
+</div>
 
 ---
 
