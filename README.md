@@ -70,3 +70,22 @@ $ ./current_mission.sh
 `> exit 0` — *Code. Automate. Secure.*
 
 </div>
+
+## 🤝 Connect
+
+[![Follow Minasileman on GitHub](https://img.shields.io/github/followers/Minasileman?style=for-the-badge&logo=github&logoColor=00ff41&color=0d1117&label=Follow%20%40Minasileman)](https://github.com/Minasileman)
+
+
+## 💼 Services
+
+> `$ ./services.sh --available` — practical builds, honest pricing, secure by design.
+
+| Service | Starting at | What you get |
+| --- | --- | --- |
+| 📊 Excel automation & dashboards | **$10** | Cleaned spreadsheets, formulas/macros, and clear dashboards that replace manual reporting |
+| 🤖 AI automation tools | **$20** | Small AI-powered scripts and workflows that automate repetitive tasks |
+| 📱 Android app prototypes | **$50** | A working Kotlin prototype of your app idea, ready to test and iterate |
+
+🎁 **First 3 clients: 50% off in exchange for honest feedback.**
+
+📬 **Contact via GitHub only** — follow [@Minasileman](https://github.com/Minasileman) and open an issue on a relevant repository to start a conversation. No private email or phone needed.
