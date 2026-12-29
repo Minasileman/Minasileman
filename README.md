@@ -31,7 +31,9 @@ $ ./current_mission.sh
 
 ## 🛡️ Featured Operation
 
-**WiFi Shield Pro** — defensive Wi-Fi security analyzer for Android: network scanning, signal analysis, security scoring, and device discovery on your own network.
+**[WiFi Shield Pro](https://github.com/Minasileman/wifishield-pro)** — defensive Wi-Fi security analyzer for Android: network scanning, signal analysis, security scoring, and device discovery on your own network.
+
+📦 **[Download v1.1 (APK)](https://github.com/Minasileman/wifishield-pro/releases/tag/v1.1)**
 
 <details>
 <summary><b>📊 GitHub Stats — click to expand</b></summary>
