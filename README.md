@@ -35,6 +35,12 @@ $ ./current_mission.sh
 
 📦 **[Download v1.1 (APK)](https://github.com/Minasileman/wifishield-pro/releases/tag/v1.1)**
 
+## 🚧 Now Building
+
+- **[WiFi Shield Pro](https://github.com/Minasileman/wifishield-pro)** ![Progress](https://img.shields.io/badge/progress-80%25-00ff41?style=flat-square&labelColor=0d1117)
+- **AI automation experiments** ![Progress](https://img.shields.io/badge/progress-45%25-00ff41?style=flat-square&labelColor=0d1117)
+- **Android/Kotlin toolkit** ![Progress](https://img.shields.io/badge/progress-60%25-00ff41?style=flat-square&labelColor=0d1117)
+
 <details>
 <summary><b>📊 GitHub Stats — click to expand</b></summary>
 <br>
@@ -42,6 +48,8 @@ $ ./current_mission.sh
 <img src="https://github-readme-stats.vercel.app/api?username=Minasileman&show_icons=true&theme=dark&hide_border=true&title_color=00ff41&icon_color=00ff41&text_color=c9d1d9&bg_color=0d1117" alt="GitHub Stats" />
 <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Minasileman&layout=compact&theme=dark&hide_border=true&title_color=00ff41&text_color=c9d1d9&bg_color=0d1117" alt="Top Languages" />
 <img src="https://github-readme-streak-stats.herokuapp.com/?user=Minasileman&theme=dark&hide_border=true&ring=00ff41&fire=00ff41&currStreakLabel=00ff41" alt="GitHub Streak" />
+<img src="https://github-profile-trophy.vercel.app/?username=Minasileman&theme=darkhub&no-frame=true&column=6" alt="GitHub Trophies" />
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=Minasileman&theme=react-dark&hide_border=true&line=00ff41&point=00ff41&color=c9d1d9&bg_color=0d1117" alt="Contribution Activity Graph" />
 </div>
 </details>
 
