@@ -1,22 +1,51 @@
-# Mina Soliman
+<div align="center">
+
+# `>_` Mina Soliman
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=00FF41&center=true&vCenter=true&width=600&lines=Software+Developer;AI+Automation+Builder;Cybersecurity+Enthusiast;Code.+Automate.+Secure." alt="Typing SVG" />
+
+![Profile Views](https://komarev.com/ghpvc/?username=Minasileman&color=00ff41&style=flat-square&label=PROFILE+VIEWS)
+![Followers](https://img.shields.io/github/followers/Minasileman?style=flat-square&color=00ff41&labelColor=0d1117)
+
+</div>
+
+---
+
+## 🖥️ `whoami`
 
 ```bash
 $ whoami
-> software developer | ai tools | automation
+> developer focused on AI tools, automation, and defensive security
+$ ./current_mission.sh
+> building practical software — secure by design
 ```
 
-## About
-Developer focused on AI-powered tools, automation, and clean, efficient code. I build practical software and explore cybersecurity concepts through defensive, hands-on projects.
+## ⚔️ Arsenal
 
-## Tech Stack
-- **Languages:** Python, Kotlin, JavaScript, SQL
-- **Mobile:** Android, Jetpack Compose
-- **Tools:** Git, GitHub, Excel automation, AI generation pipelines
-- **Interests:** Cybersecurity, network analysis, AI agents
+![Python](https://img.shields.io/badge/Python-0d1117?style=for-the-badge&logo=python&logoColor=00ff41)
+![Kotlin](https://img.shields.io/badge/Kotlin-0d1117?style=for-the-badge&logo=kotlin&logoColor=00ff41)
+![JavaScript](https://img.shields.io/badge/JavaScript-0d1117?style=for-the-badge&logo=javascript&logoColor=00ff41)
+![Android](https://img.shields.io/badge/Android-0d1117?style=for-the-badge&logo=android&logoColor=00ff41)
+![Git](https://img.shields.io/badge/Git-0d1117?style=for-the-badge&logo=git&logoColor=00ff41)
+![Linux](https://img.shields.io/badge/Linux-0d1117?style=for-the-badge&logo=linux&logoColor=00ff41)
 
-## Featured Work
-- **WiFi Shield Pro** — defensive Wi-Fi security analyzer for Android
-- Automation tools and AI-driven experiments
+## 🛡️ Featured Operation
+
+**WiFi Shield Pro** — defensive Wi-Fi security analyzer for Android: network scanning, signal analysis, security scoring, and device discovery on your own network.
+
+<details>
+<summary><b>📊 GitHub Stats — click to expand</b></summary>
+<br>
+<div align="center">
+<img src="https://github-readme-stats.vercel.app/api?username=Minasileman&show_icons=true&theme=dark&hide_border=true&title_color=00ff41&icon_color=00ff41&text_color=c9d1d9&bg_color=0d1117" alt="GitHub Stats" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Minasileman&layout=compact&theme=dark&hide_border=true&title_color=00ff41&text_color=c9d1d9&bg_color=0d1117" alt="Top Languages" />
+</div>
+</details>
 
 ---
-*Code. Automate. Secure.*
+
+<div align="center">
+
+`> exit 0` — *Code. Automate. Secure.*
+
+</div>
