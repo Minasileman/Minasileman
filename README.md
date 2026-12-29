@@ -89,3 +89,6 @@ $ ./current_mission.sh
 🎁 **First 3 clients: 50% off in exchange for honest feedback.**
 
 📬 **Contact via GitHub only** — follow [@Minasileman](https://github.com/Minasileman) and open an issue on a relevant repository to start a conversation. No private email or phone needed.
+
+📊 **Excel samples:** see [excel-automation-samples](https://github.com/Minasileman/excel-automation-samples) — sales dashboard, inventory tracker with reorder alerts, and monthly expense report.
+
