@@ -92,3 +92,17 @@ $ ./current_mission.sh
 
 📊 **Excel samples:** see [excel-automation-samples](https://github.com/Minasileman/excel-automation-samples) — sales dashboard, inventory tracker with reorder alerts, and monthly expense report.
 
+
+
+---
+
+## 🖼️ Portfolio Samples
+
+Sample work with demo data — no client or private data is shown.
+
+| Excel automation | Python automation | Logo design |
+| --- | --- | --- |
+| ![Excel sales dashboard sample](excel-sample.png) | ![Python automation sample](python-sample.png) | ![Logo design sample](logo-sample.png) |
+
+- 📊 [Excel automation samples](https://github.com/Minasileman/excel-automation-samples)
+- 🎨 [Fiverr portfolio](https://www.fiverr.com/users/minasileman/portfolio)
